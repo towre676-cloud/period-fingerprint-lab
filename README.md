@@ -4,6 +4,10 @@
 
 **Research release candidate — finite reconstruction and terminal-collision certification**, Python 3.11+ (standard library). A computational laboratory investigating which geometric properties can be deduced rigorously from finite segments of regularized quantum periods.
 
+## Sharp four- and five-coefficient collisions
+
+[Exact dimensions and replay](research/terminal-dimensions/README.md) gives first maximum weights **1,692** and **1,712** for four coefficients, **25,809** and **25,877** for five. In each pair the second threshold imposes equal dimension. All impose equal total weight. The equal-dimension K=5 optimum falls from 416 digits to 73 in six certified intervals through cap 26,000. No padding is needed in these minimizing examples. The earlier bounds below are retained for their separate proofs.
+
 ## Exact mathematical core
 
 - Weighted projective spaces: canonical weight multisets, well-formedness and exact terminal-singularity tests, supported factorial-ratio coefficients, rational recurrences.
@@ -73,7 +77,7 @@ All novelty claims are deferred until relevant earlier mathematical
 literature is compared. Numerical searches have explicitly bounded
 domains and are not a general classification of Fano varieties.
 
-## Latest exact results: compact K=4 witness and K=5 exclusion
+## Earlier compact K=4 witness and K=5 exclusion
 
 A new exact **terminal** collision has been constructed with matching
 first **four** supported period coefficients and **different dimensions**,
@@ -106,7 +110,7 @@ is **not** yet a genuine rational/integer collision.
 
 [Exact K=5 proof and reproduction](research/K5_FINITE_RANK_BOUND.md).
 
-## Latest K=5 result: rigorous existence without an explicit witness
+## Earlier K=5 existence by counting rows
 
 A finite exact-prime-count argument gives
 
@@ -150,8 +154,7 @@ well-formed **terminal** weighted projective spaces of *different dimensions*.
 This is **sharp in maximum individual weight**: an independently computed
 full-column-rank certificate modulo the prime 65521 excludes any
 nontrivial relation using only weights at most **1691**.
-The total weights and geometric dimensions of the explicit pair are
-very large and are **not** claimed minimal.
+The original construction used padding. The [dimension proof](research/terminal-dimensions/README.md) establishes minimality for the unpadded primitive pair at this first cap.
 
 The full **587-entry signed integer witness** is reconstructed from
 15 independent modular computations by Chinese remaindering and

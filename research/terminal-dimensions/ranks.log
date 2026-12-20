@@ -1,0 +1,54 @@
+large rows 2216 small 71
+pass 1218 residual 451
+pass 147 residual 264
+pass 60 residual 198
+pass 17 residual 180
+pass 4 residual 176
+pass 0 residual 176
+signed rank 1446 remaining cols 245 residual 176 bound 1694
+K, cap, equal-count, residual rank/columns, total rank lower bound 4 1691 False 245 245 1691
+large rows 2242 small 71
+pass 1229 residual 459
+pass 153 residual 267
+pass 62 residual 198
+pass 17 residual 180
+pass 4 residual 176
+pass 0 residual 176
+signed rank 1465 remaining cols 246 residual 176 bound 1714
+K, cap, equal-count, residual rank/columns, total rank lower bound 4 1711 True 246 246 1711
+large rows 37398 small 283
+pass 18891 residual 7665
+pass 2350 residual 4441
+pass 1139 residual 3172
+pass 354 residual 2800
+pass 87 residual 2708
+pass 15 residual 2693
+pass 5 residual 2688
+pass 1 residual 2687
+pass 0 residual 2687
+signed rank 22842 remaining cols 2966 residual 2687 bound 25813
+K, cap, equal-count, residual rank/columns, total rank lower bound 5 25808 False 2966 2966 25808
+large rows 37486 small 283
+pass 18936 residual 7682
+pass 2356 residual 4453
+pass 1127 residual 3198
+pass 362 residual 2819
+pass 95 residual 2720
+pass 16 residual 2704
+pass 5 residual 2699
+pass 1 residual 2698
+pass 0 residual 2698
+signed rank 22898 remaining cols 2978 residual 2698 bound 25881
+K, cap, equal-count, residual rank/columns, total rank lower bound 5 25876 True 2978 2978 25876
+large rows 37650 small 283
+pass 19027 residual 7714
+pass 2365 residual 4473
+pass 1122 residual 3221
+pass 371 residual 2833
+pass 97 residual 2732
+pass 15 residual 2717
+pass 3 residual 2714
+pass 1 residual 2713
+pass 0 residual 2713
+signed rank 23001 remaining cols 2999 residual 2713 bound 25999
+K, cap, equal-count, residual rank/columns, total rank lower bound 5 26000 True 2993 2999 25994
