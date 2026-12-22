@@ -43,7 +43,8 @@ Fault budget is e+h <= 2, maximum 30 conditioned states, 12 possible probes,
 * Integral extensions: use the archived Z/4 x Z/6 marked Ext fibre with trusted
   parity, and compute the middle group's Smith invariant factors from gcds of
   minors of the extension presentation. The exact observable target is coarser
-  than the full marked extension class. Finite enumeration checks every class.
+  than the full marked extension class. On this fibre the coarser target costs
+  2, versus 3 to recover the full class, in the same catalogue. Finite enumeration checks every class.
 * Annular: take the 12 scalar character rows of the archived composite schedule,
   grouped into six channels, and condition on three trusted integral readings.
   Explicitly check every character descends to the original quotient. The
@@ -57,8 +58,8 @@ Fault budget is e+h <= 2, maximum 30 conditioned states, 12 possible probes,
 ## Replay
 
 Run `node research/compositional_reconstruction/test.mjs` from repository root.
-The results file records exact outcomes from seven inputs, including obstructions.
-All concrete permitted adversarial leaves are checked; eight deliberately
+The results file records exact outcomes from eight inputs, including obstructions.
+All concrete permitted adversarial leaves are checked; nine deliberately
 corrupted bridges, source witnesses or certificates are rejected.
 The Lean file proves structural determination, composition, pullback,
 refinement, common-word obstruction including adaptive transcript invariance,
