@@ -76,7 +76,8 @@ theorem common_received_word {X I V : Type} (obs : X → I → V)
     by_cases hb : B i
     · simp [he, hb]
     · have same : obs x i = obs y i := by
-        by_contra h
+        apply Classical.byContradiction
+        intro h
         rcases cover i h with he' | hb' | hc'
         · exact he he'
         · exact hb hb'
