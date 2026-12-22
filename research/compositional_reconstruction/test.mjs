@@ -13,7 +13,7 @@ const q=cases.spectral_mixed,r=K.build(q);
 for(const mutate of [z=>z.contract.targets[0][0]=99,z=>z.bellman[Object.keys(z.bellman)[0]][0]=999,z=>delete z.bellman[Object.keys(z.bellman)[0]],z=>z.static.cost=0,z=>z.bellman.bogus=[0,null]]){
  const z=structuredClone(r);mutate(z);assert.throws(()=>K.verify(q,z));
 }
-for(const mutate of [z=>z.source.witness.a[0]=3,z=>z.source.modulus=4,z=>z.source.trusted[0].modulus=4]){
+for(const mutate of [z=>z.source.witness.a[0]=3,z=>z.source.modulus=4,z=>z.source.trusted[0].modulus=4,z=>z.source.probes[0].weights[0]=Number.MAX_SAFE_INTEGER]){
  const z=structuredClone(q);mutate(z);assert.throws(()=>K.build(z));
 }
 // Read a policy incrementally. No hidden state is passed to the execution API.
@@ -26,4 +26,4 @@ while(!step.complete){
 }
 assert.equal(step.target,c.contract.targets[hidden]);
 assert.ok(step.spent<=c.minimax);
-console.log('7 cases; all adversarial leaves; 8 tamper rejections; transcript replay passed.');
+console.log('8 cases; all adversarial leaves; 9 tamper rejections; transcript replay passed.');
