@@ -1,0 +1,989 @@
+{
+  "spectral_fault": {
+    "source": {
+      "kind": "spectral_integral",
+      "witness": {
+        "P": [
+          -4,
+          0,
+          0,
+          0,
+          1
+        ],
+        "f": [
+          -2,
+          0,
+          1
+        ],
+        "g": [
+          2,
+          0,
+          1
+        ],
+        "a": [
+          2,
+          0,
+          1
+        ],
+        "d": 4
+      },
+      "modulus": 3,
+      "trusted": [
+        {
+          "modulus": 3,
+          "weights": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "modulus": 3,
+          "weights": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "received": [
+        1,
+        2
+      ],
+      "basis": [
+        0,
+        1
+      ],
+      "probes": [
+        {
+          "name": "P0",
+          "cost": 1,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "P1",
+          "cost": 1,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "P0+P1",
+          "cost": 1,
+          "weights": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "P0+2P1",
+          "cost": 1,
+          "weights": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "errors": 1,
+    "erasures": 0
+  },
+  "integral_middle": {
+    "source": {
+      "kind": "integral_middle",
+      "lower": [
+        4,
+        6
+      ],
+      "upper": 12,
+      "trusted": [
+        {
+          "modulus": 2,
+          "weights": [
+            1,
+            1
+          ]
+        }
+      ],
+      "received": [
+        1
+      ],
+      "probes": [
+        {
+          "name": "x mod 4",
+          "cost": 2,
+          "modulus": 4,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "y mod 3",
+          "cost": 1,
+          "modulus": 3,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "y mod 6",
+          "cost": 3,
+          "modulus": 6,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "x mod 2",
+          "cost": 1,
+          "modulus": 2,
+          "weights": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "errors": 0,
+    "erasures": 0
+  },
+  "annular_fault": {
+    "source": {
+      "kind": "annular_integral",
+      "moduli": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        72
+      ],
+      "trusted": [
+        {
+          "modulus": 4,
+          "weights": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "modulus": 4,
+          "weights": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "modulus": 72,
+          "weights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "received": [
+        2,
+        1,
+        45
+      ],
+      "channels": [
+        {
+          "name": "channel-0",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                18,
+                18,
+                0,
+                0
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                36,
+                36,
+                18,
+                54,
+                36,
+                36
+              ],
+              "modulus": 72
+            }
+          ]
+        },
+        {
+          "name": "channel-1",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                18,
+                0
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                36,
+                0,
+                36,
+                0,
+                54,
+                0
+              ],
+              "modulus": 72
+            }
+          ]
+        },
+        {
+          "name": "channel-2",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                36,
+                0,
+                0,
+                54,
+                36,
+                1
+              ],
+              "modulus": 72
+            }
+          ]
+        },
+        {
+          "name": "channel-3",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                18,
+                18,
+                18,
+                0
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                0,
+                36,
+                54,
+                54,
+                18,
+                36
+              ],
+              "modulus": 72
+            }
+          ]
+        },
+        {
+          "name": "channel-4",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                18,
+                18,
+                0,
+                1
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                0,
+                36,
+                18,
+                36,
+                0,
+                37
+              ],
+              "modulus": 72
+            }
+          ]
+        },
+        {
+          "name": "channel-5",
+          "cost": 1,
+          "rows": [
+            {
+              "weights": [
+                0,
+                0,
+                0,
+                0,
+                18,
+                1
+              ],
+              "modulus": 72
+            },
+            {
+              "weights": [
+                0,
+                0,
+                36,
+                54,
+                18,
+                1
+              ],
+              "modulus": 72
+            }
+          ]
+        }
+      ]
+    },
+    "errors": 1,
+    "erasures": 0
+  },
+  "vero": {
+    "source": {
+      "kind": "finite",
+      "scope": "Archived Vero thresholds 2..12; two archived examples leave eleven alternatives",
+      "states": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "targets": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "probes": [
+        {
+          "name": "reef=2",
+          "cost": 1,
+          "readings": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=3",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=4",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=5",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=6",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=7",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=8",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=9",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=10",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=11",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "errors": 0,
+    "erasures": 0
+  },
+  "vero_fault": {
+    "source": {
+      "kind": "finite",
+      "scope": "Archived Vero thresholds 2..12; two archived examples leave eleven alternatives",
+      "states": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "targets": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "probes": [
+        {
+          "name": "reef=2",
+          "cost": 1,
+          "readings": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=3",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=4",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=5",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=6",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=7",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=8",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=9",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=10",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=11",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "errors": 1,
+    "erasures": 0
+  },
+  "spectral_mixed": {
+    "source": {
+      "kind": "spectral_integral",
+      "witness": {
+        "P": [
+          -4,
+          0,
+          0,
+          0,
+          1
+        ],
+        "f": [
+          -2,
+          0,
+          1
+        ],
+        "g": [
+          2,
+          0,
+          1
+        ],
+        "a": [
+          2,
+          0,
+          1
+        ],
+        "d": 4
+      },
+      "modulus": 3,
+      "trusted": [
+        {
+          "modulus": 3,
+          "weights": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "modulus": 3,
+          "weights": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "received": [
+        1,
+        2
+      ],
+      "basis": [
+        0,
+        1
+      ],
+      "probes": [
+        {
+          "name": "P0",
+          "cost": 1,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "P1",
+          "cost": 1,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "P0+P1",
+          "cost": 1,
+          "weights": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "P0+2P1",
+          "cost": 1,
+          "weights": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "repeat-P0",
+          "cost": 1,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "repeat-P1",
+          "cost": 1,
+          "weights": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "errors": 1,
+    "erasures": 1
+  },
+  "vero_erasure": {
+    "source": {
+      "kind": "finite",
+      "scope": "Four remaining Vero thresholds after trusted range restriction",
+      "states": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "targets": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "probes": [
+        {
+          "name": "reef=2-a",
+          "cost": 1,
+          "readings": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=2-b",
+          "cost": 1,
+          "readings": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=3-a",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=3-b",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reef=4-a",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "reef=4-b",
+          "cost": 1,
+          "readings": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "errors": 0,
+    "erasures": 1
+  }
+}
