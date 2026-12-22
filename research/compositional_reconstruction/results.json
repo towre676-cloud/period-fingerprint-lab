@@ -94,5 +94,18 @@
       "max": 3
     },
     "collision": null
+  },
+  "integral_full": {
+    "status": "optimal",
+    "states": 12,
+    "targets": 12,
+    "static": 3,
+    "minimax": 3,
+    "rows": 98,
+    "stress": {
+      "leaves": 12,
+      "max": 3
+    },
+    "collision": null
   }
 }
