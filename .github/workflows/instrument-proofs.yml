@@ -21,3 +21,4 @@ jobs:
         run: |
           lean --version
           lean InstrumentProofs.lean
+          lean FaultBudget.lean
