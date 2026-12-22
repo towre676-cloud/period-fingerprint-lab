@@ -26,7 +26,8 @@ theorem one_position {A : Type} [DecidableEq A] (x z : A) (r : Option A) :
       · have h : x = z := hx.trans hz.symm
         simp [wrong, erased, mismatch, hx, hz, h]
       · have h : x ≠ z := fun he => hz (he.symm.trans hx)
-        simp [wrong, erased, mismatch, hx, hz, h]
+        have hyz : y ≠ z := fun hzy => hz hzy.symm
+        simp [wrong, erased, mismatch, hx, hz, h, hyz]
     · by_cases hz : z = y
       · have h : x ≠ z := fun he => hx (he.trans hz)
         simp [wrong, erased, mismatch, hx, hz, h]
