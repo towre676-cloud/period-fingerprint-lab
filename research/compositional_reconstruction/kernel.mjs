@@ -1,7 +1,13 @@
 const makeKernel = function makeKernel(){
  "use strict";
  const assert=(v,m)=>{if(!v)throw Error(m)};
- const canonical=x=>JSON.stringify(x);
+ function canonical(x){
+    if(x===null||typeof x==="string"||typeof x==="boolean"||Number.isSafeInteger(x))return JSON.stringify(x);
+    if(Array.isArray(x))return "["+x.map(canonical).join(",")+"]";
+    if(typeof x==="object"&&x!==null&&Object.getPrototypeOf(x)===Object.prototype)
+      return "{"+Object.keys(x).sort().map(k=>JSON.stringify(k)+":"+canonical(x[k])).join(",")+"}";
+    throw Error("non-exact JSON value");
+  }
  const mod=(x,m)=>((x%m)+m)%m;
  function inverse(a,m){for(let i=1;i<m;i++)if(mod(a*i,m)===1)return i;throw Error("nonunit denominator")}
  function eq(a,b){return canonical(a)===canonical(b)}
@@ -18,7 +24,7 @@ const makeKernel = function makeKernel(){
   assert(P.at(-1)===1n&&f.at(-1)===1n&&g.at(-1)===1n&&samePoly(mul(f,g),P),"factorization");
   assert(samePoly(rem(a,f),[d])&&samePoly(rem(a,g),[0n]),"CRT ownership");
   assert(samePoly(rem(mul(a,a).map((x,i)=>x-d*(a[i]??0n)),P),[0n]),"idempotence");
-  const n=P.length-1,inv=inverse(w.d,m),M=Array.from({length:n},()=>Array(n).fill(0));
+  const n=P.length-1,inv=inverse(mod(w.d,m),m),M=Array.from({length:n},()=>Array(n).fill(0));
   for(let j=0;j<n;j++){const v=rem([...Array(j).fill(0n),...a],P);for(let i=0;i<n;i++)M[i][j]=mod(Number((v[i]??0n)%BigInt(m))*inv,m)}
   for(let i=0;i<n;i++)for(let j=0;j<n;j++)assert(mod(M[i].reduce((z,c,k)=>z+c*M[k][j],0)-M[i][j],m)===0,"reduction fails idempotence");
   return M;
@@ -49,7 +55,7 @@ const makeKernel = function makeKernel(){
    // Approximating the spectral image by arbitrary rows is not trusted:
    // every candidate evaluation is computed from the exact target.
    assert(source.basis.length>=1&&source.basis.every(i=>validInt(i)&&i>=0&&i<n),"coordinate choice");
-   probes=source.probes.map(p=>{assert(p.weights.length===source.basis.length&&p.weights.every(validInt),"spectral coefficients");return P(p.name,p.cost,targets.map(t=>mod(source.basis.reduce((a,j,i)=>a+p.weights[i]*t[j],0),m)))});
+   probes=source.probes.map(p=>{assert(p.weights.length===source.basis.length&&p.weights.every(w=>validInt(w)&&Math.abs(w)<=1e6),"spectral coefficients");return P(p.name,p.cost,targets.map(t=>mod(source.basis.reduce((a,j,i)=>a+p.weights[i]*t[j],0),m)))});
    bridge={moduli:Array(n).fill(m),reducedProjector:M,ambient:m**n,fibre:states.length,witness:source.witness};
   }else if(source.kind==="integral_middle"){
    assert(source.lower.length<=3&&source.lower.every(x=>validInt(x)&&x>=2&&x<=100)&&validInt(source.upper)&&source.upper>=2&&source.upper<=100,"extension bounds");
