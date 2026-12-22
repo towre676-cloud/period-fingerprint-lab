@@ -1,0 +1,23 @@
+name: Instrument Lean proofs
+on:
+  push:
+    paths: ['research/instrument_kernel/lean/**', '.github/workflows/instrument-proofs.yml']
+  pull_request:
+    paths: ['research/instrument_kernel/lean/**', '.github/workflows/instrument-proofs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.20.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Kernel-check proofs
+        working-directory: research/instrument_kernel/lean
+        run: |
+          lean --version
+          lean InstrumentProofs.lean
