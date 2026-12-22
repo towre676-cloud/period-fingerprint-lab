@@ -1,0 +1,111 @@
+{
+  "spectral_fault": {
+    "status": "optimal",
+    "states": 9,
+    "targets": 9,
+    "static": 4,
+    "minimax": 4,
+    "rows": 260,
+    "stress": {
+      "leaves": 90,
+      "max": 4
+    },
+    "collision": null
+  },
+  "integral_middle": {
+    "status": "optimal",
+    "states": 12,
+    "targets": 4,
+    "static": 2,
+    "minimax": 2,
+    "rows": 86,
+    "stress": {
+      "leaves": 12,
+      "max": 2
+    },
+    "collision": null
+  },
+  "annular_fault": {
+    "status": "optimal",
+    "states": 16,
+    "targets": 16,
+    "static": 5,
+    "minimax": 5,
+    "rows": 2987,
+    "stress": {
+      "leaves": 368,
+      "max": 5
+    },
+    "collision": null
+  },
+  "vero": {
+    "status": "optimal",
+    "states": 11,
+    "targets": 11,
+    "static": 10,
+    "minimax": 4,
+    "rows": 6144,
+    "stress": {
+      "leaves": 11,
+      "max": 4
+    },
+    "collision": null
+  },
+  "vero_fault": {
+    "status": "obstructed",
+    "states": 11,
+    "targets": 11,
+    "static": null,
+    "minimax": null,
+    "rows": 0,
+    "stress": null,
+    "collision": {
+      "states": [
+        0,
+        1
+      ],
+      "differing": [
+        "reef=2"
+      ]
+    }
+  },
+  "spectral_mixed": {
+    "status": "optimal",
+    "states": 9,
+    "targets": 9,
+    "static": 6,
+    "minimax": 6,
+    "rows": 3271,
+    "stress": {
+      "leaves": 414,
+      "max": 6
+    },
+    "collision": null
+  },
+  "vero_erasure": {
+    "status": "optimal",
+    "states": 4,
+    "targets": 4,
+    "static": 6,
+    "minimax": 3,
+    "rows": 447,
+    "stress": {
+      "leaves": 12,
+      "max": 3
+    },
+    "collision": null
+  },
+  "integral_full": {
+    "status": "optimal",
+    "states": 12,
+    "targets": 12,
+    "static": 3,
+    "minimax": 3,
+    "rows": 98,
+    "stress": {
+      "leaves": 12,
+      "max": 3
+    },
+    "collision": null
+  }
+}
